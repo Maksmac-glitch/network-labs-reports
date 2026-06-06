@@ -1,4 +1,7 @@
 # Лабораторная работа №4  
+
+University: ITMO University Faculty: FICT Course: Introduction in routing Year: 2026 Group: K3320 Author: makarov maksim vyacheslavovich 412999 Lab: Lab4
+
 ## Базовая коммутация и туннелирование на P4
 
 ### Цель работы

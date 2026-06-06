@@ -1,4 +1,7 @@
 # Лабораторная работа №2  
+
+University: ITMO University Faculty: FICT Course: Introduction in routing Year: 2026 Group: K3320 Author: makarov maksim vyacheslavovich 412999 Lab: Lab2
+
 ## Развёртывание дополнительного CHR и настройка через Ansible
 
 ### Цель работы

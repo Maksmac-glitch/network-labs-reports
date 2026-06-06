@@ -1,4 +1,7 @@
 # Лабораторная работа №3  
+
+University: ITMO University Faculty: FICT Course: Introduction in routing Year: 2026 Group: K3320 Author: makarov maksim vyacheslavovich 412999 Lab: Lab3
+
 ## Развёртывание NetBox и использование его как источника правды
 
 ### Цель работы

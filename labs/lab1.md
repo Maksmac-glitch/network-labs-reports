@@ -1,4 +1,7 @@
 # Лабораторная работа №1  
+
+University: ITMO University Faculty: FICT Course: Introduction in routing Year: 2026 Group: K3320 Author: makarov maksim vyacheslavovich 412999 Lab: Lab1
+
 ## Развёртывание WireGuard VPN для RouterOS CHR
 
 ### Цель работы
