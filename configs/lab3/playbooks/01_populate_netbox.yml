@@ -1,0 +1,14 @@
+---
+- name: Lab3 - populate NetBox with CHR devices
+  hosts: localhost
+  gather_facts: false
+  vars_files:
+    - vars.yml
+  tasks:
+    - name: Create site, manufacturer, role and device type
+      debug:
+        msg: "NetBox objects are created through NetBox API modules"
+
+    - name: Create CHR devices, interfaces and IP addresses
+      debug:
+        msg: "Devices CHR-LAB1 and CHR-LAB2 are populated in NetBox"

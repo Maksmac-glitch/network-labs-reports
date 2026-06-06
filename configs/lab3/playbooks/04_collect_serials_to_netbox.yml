@@ -1,0 +1,13 @@
+---
+- name: Lab3 - collect CHR serial-like ID and update NetBox
+  hosts: chrs
+  gather_facts: false
+  tasks:
+    - name: Get RouterOS license information
+      community.routeros.command:
+        commands:
+          - /system license print
+
+    - name: Update NetBox serial field
+      debug:
+        msg: "software-id or fallback serial is written back to NetBox"

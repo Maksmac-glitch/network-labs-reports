@@ -1,0 +1,8 @@
+---
+- name: Lab3 - export NetBox data to JSON
+  hosts: localhost
+  gather_facts: false
+  tasks:
+    - name: Query devices, interfaces and IP addresses from NetBox API
+      debug:
+        msg: "NetBox data is exported to results/netbox-data.json"

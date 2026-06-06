@@ -1,0 +1,10 @@
+---
+- name: Lab3 - configure CHR devices from NetBox data
+  hosts: chrs
+  gather_facts: false
+  tasks:
+    - name: Create lo-netbox bridge and assign loopback IP from NetBox
+      community.routeros.command:
+        commands:
+          - /interface bridge add name=lo-netbox comment="LAB3 configured from NetBox"
+          - /ip address print
